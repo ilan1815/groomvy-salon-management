@@ -27,10 +27,11 @@ app.get("/api/test-db", async (req, res) => {
       time: result.rows[0].now,
     });
   } catch (error) {
-    console.error(error);
+    console.error("DATABASE ERROR:", error);
 
     res.status(500).json({
       message: "Database connection failed",
+      error: error.message,
     });
   }
 });
