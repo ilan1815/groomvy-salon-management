@@ -4,7 +4,7 @@ const pool = require("./database/db");
 
 const app = express();
 
-const PORT = 5000;
+const PORT = process.env.PORT || 5000;
 
 // Middleware
 app.use(cors());
@@ -418,6 +418,6 @@ app.post("/api/inventory", async (req, res) => {
 });
 
 // Start server
-app.listen(PORT, () => {
-  console.log(`Groomvy server running on http://localhost:${PORT}`);
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`Groomvy server running on port ${PORT}`);
 });

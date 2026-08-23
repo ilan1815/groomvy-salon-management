@@ -13,6 +13,9 @@ build/
 **/dist/
 **/build/
 
+# Database backups
+*.sql
+
 # Logs
 *.log
 npm-debug.log*
@@ -30,4 +33,3 @@ Thumbs.db
 # TypeScript
 *.tsbuildinfo
 
-*.sql
